@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TIREX — sifatli avtomobil shinalari internet do'koni.">
+  <title>TIREX — Premium Tire Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <span>🚚 1 000 000 so'mdan yuqori buyurtmalarga bepul yetkazib berish</span>
+    <span>☎ +998 90 123 45 67</span>
+  </div>
+
+  <header class="header">
+    <a href="#" class="logo"><span>TI</span>REX<span class="logo-dot">.</span></a>
+
+    <nav class="nav" id="nav">
+      <a href="#home" data-i18n="home">Bosh sahifa</a>
+      <a href="#products" data-i18n="catalog">Katalog</a>
+      <a href="#brands" data-i18n="brands">Brendlar</a>
+      <a href="#about" data-i18n="about">Biz haqimizda</a>
+      <a href="#contact" data-i18n="contact">Aloqa</a>
+    </nav>
+
+    <div class="header-actions">
+      <select id="language" aria-label="Til">
+        <option value="uz">UZ</option>
+        <option value="ru">RU</option>
+        <option value="en">EN</option>
+      </select>
+      <button id="themeToggle" class="icon-btn" aria-label="Mavzuni almashtirish">☀</button>
+      <button id="cartButton" class="cart-btn">🛒 <span data-i18n="cart">Savat</span> <b id="cartCount">0</b></button>
+      <button id="menuToggle" class="menu-btn" aria-label="Menyu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow"><span class="pulse"></span> PREMIUM QUALITY • 2026</span>
+        <h1>YO‘LLARDA<br><span>ISHONCH</span> BILAN.</h1>
+        <p data-i18n="heroText">Avtomobilingiz uchun eng sifatli shinalar. Dunyoning mashhur brendlari va hamyonbop narxlar bir joyda.</p>
+        <div class="hero-buttons">
+          <a href="#products" class="primary-btn" data-i18n="shopNow">Xarid qilish ↗</a>
+          <a href="#about" class="outline-btn" data-i18n="more">Batafsil</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>25+</strong><small>SHINA BRENDI</small></div>
+          <div><strong>1.2K+</strong><small>MAHSULOT</small></div>
+          <div><strong>24/7</strong><small>YORDAM</small></div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="hero-circle"></div>
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1000&auto=format&fit=crop&q=85" alt="Premium avtomobil shinasi">
+        <div class="hero-tag"><strong>PREMIUM</strong><span>DRIVE YOUR FUTURE</span></div>
+      </div>
+      <div class="hero-vertical">TIREX AUTOMOTIVE EXPERIENCE</div>
+    </section>
+
+    <section class="benefits">
+      <div class="benefit"><span>🚚</span><div><strong data-i18n="delivery">Tez yetkazib berish</strong><small>O‘zbekiston bo‘ylab</small></div></div>
+      <div class="benefit"><span>🛡️</span><div><strong data-i18n="warranty">Rasmiy kafolat</strong><small>100% sifat kafolati</small></div></div>
+      <div class="benefit"><span>💳</span><div><strong data-i18n="payment">Qulay to‘lov</strong><small>Naqd va karta</small></div></div>
+      <div class="benefit"><span>🎧</span><div><strong data-i18n="support">24/7 yordam</strong><small>Doimo siz bilan</small></div></div>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="section-heading">
+        <div>
+          <span class="section-label">OUR COLLECTION</span>
+          <h2 data-i18n="catalogTitle">BIZNING SHINALAR</h2>
+          <p data-i18n="catalogText">Har qanday yo‘l va avtomobil uchun tanlov.</p>
+        </div>
+        <span class="product-total" id="productTotal">12+ MAHSULOT</span>
+      </div>
+
+      <div class="shop-tools">
+        <div class="search-box">
+          <span>⌕</span>
+          <input id="searchInput" type="search" placeholder="Shina yoki brendni qidiring...">
+        </div>
+        <select id="brandFilter">
+          <option value="all">Barcha brendlar</option>
+          <option>Michelin</option>
+          <option>Pirelli</option>
+          <option>Bridgestone</option>
+          <option>Continental</option>
+          <option>Goodyear</option>
+          <option>Hankook</option>
+        </select>
+        <select id="seasonFilter">
+          <option value="all">Barcha mavsumlar</option>
+          <option value="summer">Yozgi</option>
+          <option value="winter">Qishki</option>
+          <option value="allseason">Universal</option>
+        </select>
+        <select id="sortFilter">
+          <option value="default">Saralash</option>
+          <option value="low">Arzonidan qimmatiga</option>
+          <option value="high">Qimmatidan arzoniga</option>
+        </select>
+      </div>
+
+      <div class="category-tabs">
+        <button class="category active" data-category="all">Barchasi</button>
+        <button class="category" data-category="summer">☀ Yozgi</button>
+        <button class="category" data-category="winter">❄ Qishki</button>
+        <button class="category" data-category="allseason">🌦 Universal</button>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>
+        <span>🔍</span>
+        <h3>Mahsulot topilmadi</h3>
+        <p>Boshqa nom yoki filtr bilan qidirib ko‘ring.</p>
+      </div>
+    </section>
+
+    <section class="promo">
+      <div class="promo-text">
+        <span class="section-label">SPECIAL OFFER</span>
+        <h2>YANGI MAVSUM.<br><span>YANGI IMKONIYAT.</span></h2>
+        <p>Tanlangan shinalarga 20% gacha chegirma. Avtomobilingizga eng yaxshisini tanlang.</p>
+        <a href="#products" class="primary-btn">CHEGIRMALARNI KO‘RISH ↗</a>
+      </div>
+      <div class="promo-number">-20<sup>%</sup></div>
+    </section>
+
+    <section class="brands-section" id="brands">
+      <span class="section-label">WORLD'S BEST BRANDS</span>
+      <h2>ISHONCHLI BRENDLAR</h2>
+      <div class="brands-grid">
+        <span>MICHELIN</span>
+        <span>PIRELLI</span>
+        <span>BRIDGESTONE</span>
+        <span>CONTINENTAL</span>
+        <span>GOODYEAR</span>
+        <span>HANKOOK</span>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=1000&auto=format&fit=crop&q=85" alt="Avtomobil servisi">
+        <div class="about-badge"><strong>100%</strong><span>SIFAT NAZORATI</span></div>
+      </div>
+      <div class="about-content">
+        <span class="section-label">WHY CHOOSE US</span>
+        <h2>YO‘LINGIZDA<br><span>ISHONCHLI</span><br>HAMROH.</h2>
+        <p>TIREX — avtomobilingiz uchun sifatli shinalarni topishingiz mumkin bo‘lgan zamonaviy savdo platformasi.</p>
+        <ul>
+          <li>✓ Faqat sifatli mahsulotlar</li>
+          <li>✓ Raqobatbardosh narxlar</li>
+          <li>✓ Keng shina tanlovi</li>
+          <li>✓ Professional maslahat</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <span class="section-label">GET IN TOUCH</span>
+      <h2>BIZ BILAN BOG‘LANING</h2>
+      <p>Savollaringiz bormi? Biz sizga yordam berishga tayyormiz.</p>
+      <div class="contact-cards">
+        <div>📞<strong>Telefon</strong><a href="tel:+998901234567">+998 90 123 45 67</a></div>
+        <div>✉️<strong>Email</strong><a href="mailto:info@tirex.uz">info@tirex.uz</a></div>
+        <div>📍<strong>Manzil</strong><span>Toshkent, O‘zbekiston</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#" class="logo"><span>TI</span>REX<span class="logo-dot">.</span></a>
+    <p>© 2026 TIREX. Barcha huquqlar himoyalangan.</p>
+    <a href="#home">Yuqoriga ↑</a>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="drawer-header">
+      <h2>SAVAT <span id="drawerCount">(0)</span></h2>
+      <button id="closeCart" class="close-btn">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-total"><span>Jami:</span><strong id="cartTotal">0 so‘m</strong></div>
+      <button id="checkoutButton" class="primary-btn checkout-btn">BUYURTMA BERISH →</button>
+      <small>Buyurtma rasmiylashtirishdan oldin ma'lumotlaringizni tekshiring.</small>
+    </div>
+  </aside>
+
+  <div class="modal" id="checkoutModal">
+    <div class="modal-content">
+      <button class="close-btn modal-close" id="closeCheckout">✕</button>
+      <span class="section-label">ORDER DETAILS</span>
+      <h2>BUYURTMANI RASMIYLASHTIRISH</h2>
+      <form id="checkoutForm">
+        <label>Ismingiz</label>
+        <input name="name" required minlength="2" placeholder="Ismingizni kiriting">
+        <label>Telefon raqamingiz</label>
+        <input name="phone" type="tel" required placeholder="+998 90 123 45 67">
+        <label>Manzilingiz</label>
+        <textarea name="address" required placeholder="Yetkazib berish manzili"></textarea>
+        <button class="primary-btn checkout-btn" type="submit">BUYURTMANI TASDIQLASH →</button>
+      </form>
+      <div id="orderSuccess" class="success-message" hidden></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
